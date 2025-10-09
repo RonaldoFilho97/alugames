@@ -22,7 +22,7 @@
             botao.classList.remove('dashboard__item__button--return');
             botao.textContent = 'Alugar';
         } else {
-            
+            alert(`Você está alugando ${textoDoGame}, desde já boa diversão!` );
             imagem.classList.add('dashboard__item__img--rented');
             botao.classList.add('dashboard__item__button--return');
             botao.textContent = 'Devolver';
